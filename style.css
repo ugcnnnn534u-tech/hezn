@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to left, rgb(61, 80, 61), rgb(48, 89, 66));
+}
+
+#calculator {
+  font-family: Arial, sans-serif;
+  background-color: hsl(0, 0%, 15%);
+  border-radius: 16px;
+  width: 90%;
+  max-width: 400px; /* تصغير الحجم الأقصى */
+  min-width: 280px; /* تصغير الحجم الأدنى */
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+#display {
+  width: calc(100% - 40px); /* تصغير المساحة الجانبية */
+  height: 70px; /* تصغير الارتفاع */
+  background-color: hsl(0, 0%, 18%);
+  padding: 20px; /* تصغير الحشو */
+  font-size: 4.5vw; /* تصغير حجم الخط */
+  text-align: left;
+  border: none;
+  color: white;
+}
+
+#keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px; /* تصغير الفراغ بين الأزرار */
+  padding: 15px; /* تصغير الحشو */
+}
+
+button {
+  width: 100%;
+  aspect-ratio: 1/1;
+  max-width: 80px; /* تصغير الحجم الأقصى */
+  max-height: 80px; /* تصغير الحجم الأقصى */
+  background-color: hsl(0, 0%, 30%);
+  border-radius: 50%;
+  border: none;
+  color: white;
+  font-size: 3vw; /* تصغير حجم الخط */
+  font-weight: bolder;
+  cursor: pointer;
+  transition: linear 0.1s;
+}
+
+button:hover {
+  background-color: hsl(0, 0%, 44%);
+}
+
+button:active {
+  background-color: hsl(0, 0%, 30%);
+}
+
+#operator {
+  background-color: hsl(35, 100%, 50%);
+}
+
+#operator:hover {
+  background-color: hsl(35, 100%, 65%);
+}
+
+#operator:active {
+  background-color: hsl(35, 100%, 75%);
+}
+
+/* Media Queries للتكيف مع أحجام الشاشات المختلفة */
+@media screen and (min-width: 600px) {
+  #display {
+    font-size: 32px; /* تصغير حجم الخط للشاشات الكبيرة */
+  }
+
+  button {
+    font-size: 20px; /* تصغير حجم الخط للشاشات الكبيرة */
+  }
+}
+
+@media screen and (max-width: 400px) {
+  #display {
+    height: 50px; /* تصغير الارتفاع أكثر للشاشات الصغيرة */
+    padding: 15px;
+    font-size: 5vw;
+  }
+
+  #keys {
+    padding: 10px;
+    gap: 6px; /* تصغير الفراغ بين الأزرار أكثر */
+  }
+
+  button {
+    font-size: 3.5vw;
+  }
+}
